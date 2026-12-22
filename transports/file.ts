@@ -28,7 +28,7 @@ export class FileLogger extends LogTransportBase implements LogTransport {
   /**
    * Options for the file logger transport
    */
-  options: FileLoggerOptions;
+  override options: FileLoggerOptions;
 
   /**
    * Constructs a FileLogger instance.

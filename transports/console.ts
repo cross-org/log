@@ -32,7 +32,7 @@ export class ConsoleLogger extends LogTransportBase {
   /**
    * Options for the ConsoleLogger transport
    */
-  public options: ConsoleLoggerOptions;
+  public override options: ConsoleLoggerOptions;
 
   /**
    * Constructs a ConsoleLogger instance.

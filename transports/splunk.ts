@@ -37,7 +37,7 @@ export class SplunkHecLogger extends LogTransportBase implements LogTransport {
   /**
    * Options for the Splunk HEC Transport
    */
-  public options: SplunkHecClientOptions;
+  public override options: SplunkHecClientOptions;
 
   /**
    * Creates a new SplunkHecLogger instance.

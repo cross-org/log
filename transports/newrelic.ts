@@ -47,7 +47,7 @@ export class NewRelicLogger extends LogTransportBase implements LogTransport {
   /**
    * Options for the NewRelicLogger Transport
    */
-  public options: NewRelicLoggerOptions;
+  public override options: NewRelicLoggerOptions;
 
   /**
    * Creates a new NewRelicLogger instance.
