@@ -1,8 +1,8 @@
 import { appendFile } from "node:fs/promises";
 import {
-  LogTransport,
+  type LogTransport,
   LogTransportBase,
-  LogTransportBaseOptions,
+  type LogTransportBaseOptions,
 } from "./base.ts";
 import { Severity } from "../src/types.ts";
 import { deepMerge } from "@cross/deepmerge";
@@ -28,7 +28,7 @@ export class FileLogger extends LogTransportBase implements LogTransport {
   /**
    * Options for the file logger transport
    */
-  options: FileLoggerOptions;
+  override options: FileLoggerOptions;
 
   /**
    * Constructs a FileLogger instance.

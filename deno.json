@@ -9,7 +9,7 @@
     "./newrelic": "./transports/newrelic.ts"
   },
   "imports": {
-    "@cross/deepmerge": "jsr:@cross/deepmerge@^1.0.0",
+    "@cross/deepmerge": "jsr:@cross/deepmerge@^2.0.0",
     "@cross/test": "jsr:@cross/test@^0.0.9",
     "@cross/utils": "jsr:@cross/utils@^0.7.1",
     "@std/assert": "jsr:@std/assert@^0.220.1"

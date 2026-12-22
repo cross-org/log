@@ -1,9 +1,9 @@
 import {
-  LogTransport,
+  type LogTransport,
   LogTransportBase,
-  LogTransportBaseOptions,
+  type LogTransportBaseOptions,
 } from "./base.ts";
-import { Severity } from "../src/types.ts";
+import type { Severity } from "../src/types.ts";
 import { deepMerge } from "@cross/deepmerge";
 
 /**
@@ -37,7 +37,7 @@ export class SplunkHecLogger extends LogTransportBase implements LogTransport {
   /**
    * Options for the Splunk HEC Transport
    */
-  public options: SplunkHecClientOptions;
+  public override options: SplunkHecClientOptions;
 
   /**
    * Creates a new SplunkHecLogger instance.
