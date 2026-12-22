@@ -1,9 +1,9 @@
 import {
-  LogTransport,
+  type LogTransport,
   LogTransportBase,
-  LogTransportBaseOptions,
+  type LogTransportBaseOptions,
 } from "./base.ts";
-import { Severity } from "../src/types.ts";
+import type { Severity } from "../src/types.ts";
 import { deepMerge } from "@cross/deepmerge";
 
 /**
